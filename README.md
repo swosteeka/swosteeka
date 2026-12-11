@@ -15,7 +15,5 @@ Welcome to my GitHub profile!
 - JavaScript (Learning)
 
   ### My Projects
-- [HTML Practice]– (My first HTML projects.)
+- [HTML Practice]– (https://github.com/swosteeka/swosteeka-)
 - Personal Website – Learning web page design.
-
-  - GitHub: [My Profile](https://github.com/swosteeka/swosteeka-)
