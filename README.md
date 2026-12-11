@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Swosteeka 👋
+🎓CSIT Student | Aspiring Web Developer
 
-<!--
-**swosteeka/swosteeka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+### About Me
+-💻 Currently learning HTML and CSS.
+-🌿 Interested in web development.
+- 📚Exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills & Technologies
+- HTML
+- CSS
+- C++
+- JavaScript (Learning)
+
+  ### My Projects
+- HTML Practice – My first HTML projects.
+- Personal Website – Learning web page design.
+
+  - GitHub: [My Profile](https://github.com/swosteeka/swosteeka-)
