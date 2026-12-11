@@ -3,19 +3,19 @@
 
 Welcome to my GitHub profile!
 
-### About Me
--💻 Currently learning HTML and CSS.
--🌿 Interested in web development.
-- 📚Exploring new technologies.
+## About Me
+---💻 Currently learning HTML and CSS.
+---🌿 Interested in web development.
+--- 📚Exploring new technologies.
 
-### Skills & Technologies
+## Skills & Technologies
 - HTML
 - CSS
 - C++
 - JavaScript (Learning)
 
   ### My Projects
-- HTML Practice – My first HTML projects.
+- [HTML Practice]– (My first HTML projects.)
 - Personal Website – Learning web page design.
 
   - GitHub: [My Profile](https://github.com/swosteeka/swosteeka-)
